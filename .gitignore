@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data (do not commit unless redistribution is permitted)
+marketing_AB.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
