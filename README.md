@@ -135,10 +135,3 @@ The observed relative lift is approximately 43%, below the hypothetical 50% plan
 - Consider segment-level analysis by ad exposure, day, and hour, while accounting for multiple comparisons.
 - Validate the traffic assumptions and model experiment allocation separately from total traffic.
 
-## Author
-
-Add your name, profile, and contact links here.
-
-## License
-
-No license has been selected. Unless a license is added, the default copyright applies and reuse permissions are not granted.
